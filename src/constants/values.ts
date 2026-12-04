@@ -155,3 +155,14 @@ export const AI_EXPORT_WEEKS = 12;
 
 /** Number of past days whose entries are listed one by one in the AI stats export */
 export const AI_EXPORT_DETAIL_DAYS = 90;
+// IA (POLLINATIONS)
+// ============================================================================
+
+/** Timeout d'une requête texte/image vers Pollinations (ms) */
+export const AI_REQUEST_TIMEOUT_MS = 20000;
+
+/** Nombre maximum d'appels IA gardés dans le journal de debug (mémoire uniquement) */
+export const AI_DEBUG_MAX_ENTRIES = 30;
+
+/** Taille maximum (caractères) d'une requête ou réponse gardée dans le journal de debug */
+export const AI_DEBUG_MAX_CHARS = 20000;
