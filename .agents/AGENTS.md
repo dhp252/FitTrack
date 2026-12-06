@@ -7,7 +7,7 @@ Spix is a privacy-first, offline-first React Native / Expo fitness tracker (Andr
 | File | Trigger | Holds |
 |---|---|---|
 | [rules/dev.md](rules/dev.md) | always on | Coding standards, git, testing |
-| [rules/codebase_structure.md](rules/codebase_structure.md) | always on | Directory layout, module boundaries, config rules |
+| [rules/code_architecture.md](rules/code_architecture.md) | always on | Design principles, directory layout, module boundaries, config rules |
 | [rules/system_spec.md](rules/system_spec.md) | always on | Stack, environments, build flavors, design notes |
 | [rules/gotchas.md](rules/gotchas.md) | always on | Platform and cross-cutting traps |
 | [rules/features.md](rules/features.md) | always on | How to find and read feature docs |
@@ -28,7 +28,7 @@ Spix is a privacy-first, offline-first React Native / Expo fitness tracker (Andr
 - Surface up to 3 "things you didn't ask about but should decide".
 - If the goal is unclear, show a sketch (tree, sample output) instead of describing options.
 ### Structure
-- Follow rules/codebase_structure.md. Before a new layout, show the tree with one line per folder.
+- Follow rules/code_architecture.md. Before a new layout, show the tree with one line per folder.
 - New pattern not in that file: name it, 2-line meaning, what it buys here; add it once approved.
 ### Writing to me
 - The reply stands alone: never rely on anything only in your reasoning.
