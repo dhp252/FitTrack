@@ -1,15 +1,25 @@
 ---
 trigger: always_on
-description: Project directory layout, module boundaries, and configuration rules.
+description: Design principles, directory layout, module boundaries, configuration rules and structure preferences.
 ---
 
-# Codebase Structure & Architecture: Spix (FitTrack)
+# Code Architecture: Spix (FitTrack)
 
 This document specifies the directory hierarchy, module boundaries, and configuration rules for the Spix app (repo `dhp252/FitTrack`, npm name `spix-app`).
 
 ---
 
-## 1. Directory Layout & Roles
+## 1. Design Principles
+
+- Prefer composition over inheritance.
+- Follow SOLID, DRY, KISS, YAGNI, and SLAP principles.
+- Avoid hardcoding default fallback values for core parameters; declare them in `src/constants/values.ts` (numbers, limits, XP rules), `src/constants/safety.ts`, or `defaultSettings` in `src/stores/appStore.ts`.
+- Reuse existing helper modules instead of re-implementing them inline: `src/utils/date.ts` (dates, weeks, streaks), `src/constants/values.ts` (`isSportEntryType`, `SPORT_ENTRY_TYPES`), `src/utils/logger.ts` (loggers), `src/services/network/httpClient.ts` (`fetchWithRetry`), `src/stores/selectors.ts` (memoized store hooks).
+- New UI components go in `src/components/ui/` (generic) or a feature folder under `src/components/`, exported from that folder's `index.ts`, with a TypeScript props interface above the component.
+
+---
+
+## 2. Directory Layout & Roles
 
 ### Screens (Expo Router, file-based routes)
 *   `app/` — One file per route. `_layout.tsx` holds the root stack and the custom bottom tab bar (`TAB_CONFIG`: Today, Workout, Ploppy, Social, Progress, Tools, Settings).
@@ -47,7 +57,7 @@ This document specifies the directory hierarchy, module boundaries, and configur
 
 ---
 
-## 2. Module Boundaries
+## 3. Module Boundaries
 
 *   **Screens stay thin where a module exists**: the rep counter screen only wires `useRepCounter` to components; run logic lives in `src/services/runTracker.ts` and `src/stores/runStore.ts`.
 *   **Services don't import screens.** Stores may call services; services may read stores via `getState()` only where already established (e.g. social sync).
@@ -56,9 +66,29 @@ This document specifies the directory hierarchy, module boundaries, and configur
 
 ---
 
-## 3. Configuration & Extension Rules
+## 4. Configuration & Extension Rules
 
 *   **User settings** live in `UserSettings` (`src/types/index.ts`) with defaults in `defaultSettings` (`src/stores/appStore.ts`). New settings get a typed field there; don't read untyped fields through casts (the `runSettings` cast in run screens is a known exception, see F-008).
 *   **App constants** (limits, XP, storage keys) go in `src/constants/values.ts`, grouped by feature section.
 *   **Environment variables**: `EXPO_PUBLIC_SUPABASE_URL`, `EXPO_PUBLIC_SUPABASE_ANON_KEY` (social, optional), `EXPO_PUBLIC_BUILD_FLAVOR` (`standard` | `foss`).
 *   **Adding an entry type**: type in `src/types/index.ts` → `add*` action in `appStore` → XP rule in `calculateXpForEntry` (`gamificationStore.ts`) → zod schema in `src/utils/validation.ts` → form in `src/components/forms/` → picker in `AddEntryBottomSheet`.
+
+---
+
+## 5. Structure preferences
+
+Based on: **Screaming Architecture** / package by feature (Robert C. Martin), **The Twelve-Factor App** (factor III, config), and the **Strategy**, **Factory** and **Template Method** design patterns.
+
+### Always
+*   **Screaming Architecture (package by feature)**: group business logic by feature or use case, so the folder tree says what the system does (e.g. `allocator/`, `route_planning/`, `billing/`), not which framework or technical layer it uses.
+*   **`utils/` for small shared helpers**: a `utils/` package is fine, split into modules by topic (e.g. `coords.py`, `weekday.py`, `date.ts`). No catch-all `utils.py`, `helpers.py` or `managers.py`.
+*   **Entry point reads top to bottom**: the entry point (`main.py`, a job notebook, an app shell) calls the feature packages in order and stays thin.
+
+### Patterns to use when needed
+List under "Approved patterns" only the ones this project uses.
+*   **Strategy + Factory** (swappable algorithm): `base.py` (abstract class) + one module per implementation + `factory.py` (name-to-class dict and `get_<x>(cfg)`). Use when one step has two or more interchangeable algorithms.
+*   **Template Method / plugin hooks** (per-OpCo steps): `hooks/<opco>/` (e.g. `filter.py`, `transform.py`, `validate.py`) plus `conf/country/<opco>.yaml`. Use when countries differ in the steps they run, not only in their values.
+
+### Approved patterns
+Each pattern approved for this project, with a one-line meaning in everyday words. Add a pattern here only after the user approves it.
+*   [none recorded yet]
