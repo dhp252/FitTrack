@@ -53,7 +53,7 @@ Lets the user log six kinds of entries: home workout (free-text exercises, optio
 - Free-text exercises instead of a structured exercise model: [TODO: not recorded]
 
 ## Assumptions
-- See A-1 in `system_spec.md` (weeks start Monday).
+- See A-1 in `system_architecture.md` (weeks start Monday).
 
 ## Risks
 - All data is in one persisted store on the device; losing the app data loses everything unless the user made a backup (F-017).

@@ -46,7 +46,7 @@ Turns sport entries into motivation. Each sport entry earns XP (home 50, +10 ove
 - [TODO: not recorded] (the file header says the store was "completely redone for reliability", but not what it replaced or why)
 
 ## Assumptions
-- See A-1 in `system_spec.md`.
+- See A-1 in `system_architecture.md`.
 
 ## Risks
 None known.

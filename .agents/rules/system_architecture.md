@@ -3,7 +3,7 @@ trigger: always_on
 description: Core technical stack, local development/deployment environments, and key system design notes.
 ---
 
-# System Specification: Spix (FitTrack)
+# System Architecture: Spix (FitTrack)
 
 This document defines the core programming stack, local/production environment settings, and structural design notes for the Spix app.
 

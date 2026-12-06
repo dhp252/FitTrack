@@ -39,7 +39,7 @@ None known.
 - [TODO: not recorded]
 
 ## Assumptions
-- See A-1 in `system_spec.md`.
+- See A-1 in `system_architecture.md`.
 
 ## Risks
 None known.

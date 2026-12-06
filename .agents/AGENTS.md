@@ -8,7 +8,7 @@ Spix is a privacy-first, offline-first React Native / Expo fitness tracker (Andr
 |---|---|---|
 | [rules/dev.md](rules/dev.md) | always on | Coding standards, git, testing |
 | [rules/code_architecture.md](rules/code_architecture.md) | always on | Design principles, directory layout, module boundaries, config rules |
-| [rules/system_spec.md](rules/system_spec.md) | always on | Stack, environments, build flavors, design notes |
+| [rules/system_architecture.md](rules/system_architecture.md) | always on | Stack, environments, build flavors, design notes |
 | [rules/gotchas.md](rules/gotchas.md) | always on | Platform and cross-cutting traps |
 | [rules/features.md](rules/features.md) | always on | How to find and read feature docs |
 | [rules/issues.md](rules/issues.md) | on demand | Cross-cutting backlog and milestones |
