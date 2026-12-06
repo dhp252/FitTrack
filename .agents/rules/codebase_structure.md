@@ -62,3 +62,11 @@ This document specifies the directory hierarchy, module boundaries, and configur
 *   **App constants** (limits, XP, storage keys) go in `src/constants/values.ts`, grouped by feature section.
 *   **Environment variables**: `EXPO_PUBLIC_SUPABASE_URL`, `EXPO_PUBLIC_SUPABASE_ANON_KEY` (social, optional), `EXPO_PUBLIC_BUILD_FLAVOR` (`standard` | `foss`).
 *   **Adding an entry type**: type in `src/types/index.ts` → `add*` action in `appStore` → XP rule in `calculateXpForEntry` (`gamificationStore.ts`) → zod schema in `src/utils/validation.ts` → form in `src/components/forms/` → picker in `AddEntryBottomSheet`.
+
+---
+
+## 4. Structure preferences
+
+*   **Group by feature or use case**: folder names should read like the problem the code solves (e.g. `billing/`, `route_planning/`), not like technical layers (`utils/`, `helpers/`, `managers/`).
+*   **Approved patterns**: each pattern approved for this project, with a one-line meaning in everyday words. Add a pattern here only after the user approves it.
+    *   [none recorded yet]
