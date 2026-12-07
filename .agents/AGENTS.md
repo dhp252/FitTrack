@@ -19,9 +19,11 @@ Paths are relative to `.agents/`. `rules/` says how to work; the other folders d
 | [plan/task_history.md](plan/task_history.md) | session start and end | Recent session log and next steps |
 | [plan/task_history_archive.md](plan/task_history_archive.md) | on demand | Older session log |
 | [features/INDEX.md](features/INDEX.md) | before feature work | One line per feature, links to each README |
+| [agents/README.md](agents/README.md) | before starting a subagent, and at session end | When to use a subagent, the model for each role, and the final audit |
 
 ## Session end
 Before proposing a commit or PR, record the work, show the doc changes with the commit summary, and commit them with the code. Skip any file the session didn't change.
+- Final audit (code changes only): run `agents/reviewer.md` over the whole diff as `agents/README.md` says, fix the findings, and put the audit line in the commit summary.
 - `plan/task_history.md`: one entry at the top: what changed, why, which files, how it was tested. Keep the 10 newest dates there; append older ones to `plan/task_history_archive.md`.
 - Feature docs: if a changed file is in a feature README's `files:` list, run `meta-feature-docs` in update mode (it also writes cross-feature decisions to `design/decisions.md`).
 - `rules/gotchas.md`: a new platform or cross-cutting trap. A trap of one feature goes in its README.
