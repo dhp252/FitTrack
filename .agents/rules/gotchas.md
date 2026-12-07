@@ -1,5 +1,4 @@
 ---
-trigger: always_on
 description: Technical execution gotchas, platform constraints, and environment traps.
 ---
 

@@ -1,5 +1,4 @@
 ---
-trigger: model_decision
 description: Product Requirements Document (PRD) outlining requirements, success metrics, and validation schemas.
 ---
 

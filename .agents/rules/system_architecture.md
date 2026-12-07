@@ -1,5 +1,4 @@
 ---
-trigger: always_on
 description: Core technical stack, local development/deployment environments, and key system design notes.
 ---
 

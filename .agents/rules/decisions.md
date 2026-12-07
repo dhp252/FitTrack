@@ -1,5 +1,4 @@
 ---
-trigger: model_decision
 description: Decisions that span several features, with the options considered and why. Feature-specific decisions live in each feature's README.
 ---
 

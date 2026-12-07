@@ -1,5 +1,4 @@
 ---
-trigger: model_decision
 description: Active backlogs, project issues, and upcoming features checklist.
 ---
 
