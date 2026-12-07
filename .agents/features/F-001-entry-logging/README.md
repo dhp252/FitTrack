@@ -48,7 +48,7 @@ Lets the user log six kinds of entries: home workout (free-text exercises, optio
 - **Rule**: Pass `customDate`/`customCreatedAt` for anything imported.
 
 ## Why
-- Local-only storage: see D-1 in `rules/decisions.md`.
+- Local-only storage: see D-1 in `design/decisions.md`.
 - MMKV with AsyncStorage fallback: [TODO: not recorded]
 - Free-text exercises instead of a structured exercise model: [TODO: not recorded]
 

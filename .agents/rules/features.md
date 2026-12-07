@@ -10,4 +10,4 @@ Each feature has a folder in `.agents/features/`. Its README holds everything ab
 - Before proposing a design or an alternative, read the feature's Why section. Don't re-propose a rejected option without saying what has changed.
 - Open a feature's design docs only when you need the full reasoning behind a decision.
 - `verified:` is the main-repo commit the README was last checked against. If `git log <hash>..HEAD -- <files>` lists commits, or the value ends in `+wip`, check those changes against the README before relying on it.
-- Change feature docs through `meta-feature-docs` (usually at the end of a session, via `meta-persist-session-learnings`), not ad hoc.
+- Change feature docs through `meta-feature-docs` (at the latest in the "Session end" step of AGENTS.md), not ad hoc.
