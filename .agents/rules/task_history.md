@@ -1,5 +1,4 @@
 ---
-trigger: model_decision
 description: High-level list of completed sessions and upcoming planned features
 ---
 

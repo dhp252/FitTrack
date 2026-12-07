@@ -1,5 +1,4 @@
 ---
-trigger: always_on
 description: Design principles, directory layout, module boundaries, configuration rules and structure preferences.
 ---
 

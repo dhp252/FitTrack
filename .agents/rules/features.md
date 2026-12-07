@@ -1,5 +1,4 @@
 ---
-trigger: always_on
 description: How to find and read feature docs in .agents/features/ before working on a feature's code.
 ---
 

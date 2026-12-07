@@ -1,7 +1,3 @@
----
-trigger: always_on
----
-
 # Developer Rules: Spix (FitTrack)
 
 This document contains instructions for coding standards, workflows, testing, and git commands. Do not edit unless instructed by the human developer.

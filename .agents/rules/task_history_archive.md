@@ -1,5 +1,4 @@
 ---
-trigger: model_decision
 description: Archive log containing older completed session summaries to keep the active task_history.md short and clean.
 ---
 
