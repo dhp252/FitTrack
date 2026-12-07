@@ -2,21 +2,31 @@
 
 Spix is a privacy-first, offline-first React Native / Expo fitness tracker (Android first). Read the always-on rules below before working; open the others when the task needs them.
 
-## Workspace Rules Index
+## Workspace Index
 
-| File | Trigger | Holds |
+Paths are relative to `.agents/`. `rules/` says how to work; the other folders describe the project.
+
+| File | Read | Holds |
 |---|---|---|
-| [rules/dev.md](rules/dev.md) | always on | Coding standards, git, testing |
-| [rules/code_architecture.md](rules/code_architecture.md) | always on | Design principles, directory layout, module boundaries, config rules |
-| [rules/system_architecture.md](rules/system_architecture.md) | always on | Stack, environments, build flavors, design notes |
-| [rules/gotchas.md](rules/gotchas.md) | always on | Platform and cross-cutting traps |
-| [rules/features.md](rules/features.md) | always on | How to find and read feature docs |
-| [rules/issues.md](rules/issues.md) | on demand | Cross-cutting backlog and milestones |
-| [rules/decisions.md](rules/decisions.md) | on demand | Decisions that span features (D-IDs) |
-| [rules/general_prd.md](rules/general_prd.md) | on demand | Product requirements, F-entries |
-| [rules/task_history.md](rules/task_history.md) | on demand | Recent session log and next steps |
-| [rules/task_history_archive.md](rules/task_history_archive.md) | on demand | Older session log |
-| [features/INDEX.md](features/INDEX.md) | on demand | One line per feature, links to each README |
+| [rules/dev.md](rules/dev.md) | always | Coding standards, git, testing |
+| [rules/code_architecture.md](rules/code_architecture.md) | always | Design principles, directory layout, module boundaries, config rules |
+| [rules/gotchas.md](rules/gotchas.md) | always | Platform and cross-cutting traps |
+| [rules/features.md](rules/features.md) | always | How to find and read feature docs |
+| [design/system_architecture.md](design/system_architecture.md) | always | Stack, environments, build flavors, design notes |
+| [design/decisions.md](design/decisions.md) | on demand | Decisions that span features (D-IDs) |
+| [product/general_prd.md](product/general_prd.md) | on demand | Product requirements, F-entries |
+| [plan/issues.md](plan/issues.md) | on demand | Cross-cutting backlog and milestones |
+| [plan/task_history.md](plan/task_history.md) | session start and end | Recent session log and next steps |
+| [plan/task_history_archive.md](plan/task_history_archive.md) | on demand | Older session log |
+| [features/INDEX.md](features/INDEX.md) | before feature work | One line per feature, links to each README |
+
+## Session end
+Before proposing a commit or PR, record the work, show the doc changes with the commit summary, and commit them with the code. Skip any file the session didn't change.
+- `plan/task_history.md`: one entry at the top: what changed, why, which files, how it was tested. Keep the 10 newest dates there; append older ones to `plan/task_history_archive.md`.
+- Feature docs: if a changed file is in a feature README's `files:` list, run `meta-feature-docs` in update mode (it also writes cross-feature decisions to `design/decisions.md`).
+- `rules/gotchas.md`: a new platform or cross-cutting trap. A trap of one feature goes in its README.
+- `plan/issues.md`: new cross-cutting work or a milestone change. Feature items stay in their README.
+- `design/system_architecture.md`: a change to the stack, environments or deployment.
 
 ## Collaboration
 ### Decisions

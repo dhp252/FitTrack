@@ -47,7 +47,7 @@ An optional social layer on Supabase. The user signs up with email, password and
 - **Problem**: Only entries created in the last 5 minutes without `customCreatedAt` are auto-shared (see F-001).
 
 ## Why
-- Optional Supabase backend: see D-3 in `rules/decisions.md`.
+- Optional Supabase backend: see D-3 in `design/decisions.md`.
 - Leaderboard bots and feature flags table: [TODO: not recorded]
 
 ## Assumptions

@@ -37,7 +37,7 @@ Local scheduled reminders: a daily streak reminder at a chosen time, up to four 
 - **Rule**: Local notifications must not depend on a push token.
 
 ## Why
-- Flavor split: see D-2 in `rules/decisions.md`.
+- Flavor split: see D-2 in `design/decisions.md`.
 
 ## Assumptions
 None known.

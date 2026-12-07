@@ -68,7 +68,7 @@ A guided session that counts reps for push-ups, pull-ups, sit-ups, squats and ju
 - The lite pose model trades accuracy for speed (commit `f22cbf2` "Revert lite model" and later commits show it was switched back and forth). [TODO: which model ships now and why]
 
 ## Open issues & backlog
-- [ ] Delete `src/components/rep-counter/` (issue; tracked in `rules/issues.md`)
+- [ ] Delete `src/components/rep-counter/` (issue; tracked in `plan/issues.md`)
 - [ ] Multi-exercise circuits, e.g. run a generated workout (F-014) through the counter (idea)
 - [ ] Form feedback beyond counting (idea)
 

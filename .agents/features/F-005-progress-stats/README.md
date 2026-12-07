@@ -46,7 +46,7 @@ None known.
 
 ## Open issues & backlog
 - [ ] Personal records per exercise and per run distance (idea)
-- [ ] `app/progress.tsx.bak` is committed and unused (issue; tracked in `rules/issues.md`)
+- [ ] `app/progress.tsx.bak` is committed and unused (issue; tracked in `plan/issues.md`)
 
 ## Log
 - 2026-11-24: backfilled

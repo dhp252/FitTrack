@@ -68,7 +68,7 @@ With debug mode on, every Pollinations call is recorded in an in-memory log (`ai
 - **Rejected**: Always-on persisted log (prompts include workout data and could leak through backups); dev-only `console.warn` (invisible in release builds, which is where the user hits the failures).
 - **Source**: 2026-11-24 thread "Enlarge AI screens and add debug view".
 
-- Opt-in network feature: see D-1 in `rules/decisions.md`.
+- Opt-in network feature: see D-1 in `design/decisions.md`.
 - Pollinations as the provider, and a user-owned key: [TODO: not recorded]
 
 ## Assumptions
