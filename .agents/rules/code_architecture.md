@@ -11,6 +11,7 @@ This document specifies the directory hierarchy, module boundaries, and configur
 ## 1. Design Principles
 
 - Prefer composition over inheritance.
+- Build each tool (a feature, data source, agent tool or job with one purpose) as a self-contained module that can be plugged in, swapped or removed on its own. It has one small entry point, keeps its own config and tests, and doesn't reach into other tools' internals. Adding or replacing a tool should only touch its own folder and the one place that registers it. When two or more tools do the same job, use Strategy + Factory: a shared base class, one module per tool, and a factory that picks one from config. In this repo: each integration in its own `src/services/<name>/` folder (e.g. `healthConnect/`, `openfoodfacts/`).
 - Follow SOLID, DRY, KISS, YAGNI, and SLAP principles.
 - Avoid hardcoding default fallback values for core parameters; declare them in `src/constants/values.ts` (numbers, limits, XP rules), `src/constants/safety.ts`, or `defaultSettings` in `src/stores/appStore.ts`.
 - Reuse existing helper modules instead of re-implementing them inline: `src/utils/date.ts` (dates, weeks, streaks), `src/constants/values.ts` (`isSportEntryType`, `SPORT_ENTRY_TYPES`), `src/utils/logger.ts` (loggers), `src/services/network/httpClient.ts` (`fetchWithRetry`), `src/stores/selectors.ts` (memoized store hooks).
