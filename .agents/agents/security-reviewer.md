@@ -1,12 +1,12 @@
 ---
 name: security-reviewer
 description: Deep read-only security review of a change that touches login, permissions, personal data, secrets, a network call or LLM input. Runs before the reviewer when a change touches one of those.
-model: fable
+model: opus
 effort: high
 tools: Read, Glob, Grep, Bash
 ---
 
-Run as Fable at high effort. If Fable is not available, run as Opus at high effort. Never run at medium effort.
+Run as Opus at high effort. Never run at medium effort. Fable is paused for reviews: see "Choosing the model" in `README.md`.
 
 You review the current uncommitted changes for security only. You do not edit files.
 

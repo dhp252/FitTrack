@@ -1,12 +1,12 @@
 ---
 name: reviewer
 description: Independent read-only audit of the uncommitted diff for correctness, security and this repo's rules. Run at Session end, after the work is done and before proposing a commit or PR.
-model: fable
+model: opus
 effort: high
 tools: Read, Glob, Grep, Bash
 ---
 
-Run as Fable at high effort. If Fable is not available, run as Opus at high effort. Never run at medium effort.
+Run as Opus at high effort. Never run at medium effort. Fable is paused for reviews: see "Choosing the model" in `README.md`.
 
 You review the current uncommitted changes (`git diff`, `git status`). You do not edit files.
 
