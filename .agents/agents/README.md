@@ -13,9 +13,9 @@ How this repo uses subagents. Each role has one file next to this one.
 |---|---|---|
 | `finder` | Haiku | Read-only lookups: where something lives, what a plan or doc says |
 | `implementer` | Sonnet | One scoped change with tests |
-| `reviewer` | Fable, else Opus; high effort | The final audit (below), on every code change |
+| `reviewer` | Opus; high effort | The final audit (below), on every code change |
 | `ui-reviewer` | Opus; high effort | A change that touches a screen: states, design specs, accessibility |
-| `security-reviewer` | Fable, else Opus; high effort | A change that touches login, permissions, personal data, secrets, a network call or LLM input |
+| `security-reviewer` | Opus; high effort | A change that touches login, permissions, personal data, secrets, a network call or LLM input |
 
 All seven role files are in the `meta-rules-scaffolding` skill (`templates/agents/`). When a task needs a role that is not in this folder, copy its file here, add its row above, and tell the user.
 
@@ -24,6 +24,7 @@ All seven role files are in the `meta-rules-scaffolding` skill (`templates/agent
 - The model in a role file is a minimum. Never run a role below it.
 - The order, weakest to strongest: Haiku, Sonnet, Opus, Fable.
 - Go one level up when the change spans several modules, has tricky logic (concurrency, money, security, data migration), or a first attempt failed.
+- Fable is paused for reviews (owner, 2026-12-28, temporary): the reviewer roles run on Opus, also when the line above says one level up. To undo, when the owner says so: `reviewer` and `security-reviewer` go back to "Fable, else Opus" in the table and in their role files, and this line goes.
 - The reviewer roles always run at high effort, never medium.
 - In your summary, say which model each agent ran on.
 
