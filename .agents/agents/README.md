@@ -17,7 +17,7 @@ How this repo uses subagents. Each role has one file next to this one.
 | `ui-reviewer` | Opus; high effort | A change that touches a screen: states, design specs, accessibility |
 | `security-reviewer` | Opus; high effort | A change that touches login, permissions, personal data, secrets, a network call or LLM input |
 
-All seven role files are in the `meta-rules-scaffolding` skill (`templates/agents/`). When a task needs a role that is not in this folder, copy its file here, add its row above, and tell the user.
+All seven role files are in the `meta-agents-scaffolding` skill (`templates/agents/`). When a task needs a role that is not in this folder, copy its file here, add its row above, and tell the user.
 
 ## Choosing the model
 
